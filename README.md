@@ -1,11 +1,11 @@
 # Guitar Tabs
 
-个人吉他谱收藏，收录喜欢的歌曲和指弹曲目。
+A personal collection of guitar tabs for favorite songs and fingerstyle pieces.
 
-## 谱集
+## Collection
 
-吉他谱位于仓库根目录，包含 PDF 和 Word 文档。部分曲目提供不同调式的版本，文件名中会注明，例如 `lowC`。
+Tabs are stored in the repository root as PDF and Word documents. Some pieces have multiple tuning versions, indicated in the filename (for example, `lowC`).
 
-## 使用
+## Usage
 
-下载所需文件后，使用 PDF 阅读器或 Word 等兼容软件打开即可。
+Download a file and open it with a PDF reader or a compatible Word application.
